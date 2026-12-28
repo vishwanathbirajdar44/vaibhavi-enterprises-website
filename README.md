@@ -1,2 +1,3 @@
-# vaibhavi-enterprises-website
-Mobile-first lead-generation website for appliance repair business in Pune with WhatsApp, booking form and Google Sheets lead tracking.
+Live: https://vaibhavienterprisespune.co.in
+Features: mobile-first, Call/WhatsApp, booking form, Google Sheets lead tracking, GA4, SEO service/area/brand pages.
+Tech: HTML, CSS, JavaScript, Apps Script, Cloudflare.
